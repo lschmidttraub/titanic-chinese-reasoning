@@ -1,6 +1,6 @@
 {
   "mid_layer_mask_chinese.eval": {
-    "eval_id": "BuP4fppFmo6qeKazCTrauT",
+    "eval_id": "Qn6qsvwvgf8STwgqq85gw6",
     "run_id": "mid_layer_mask_chinese",
     "task": "Middle-layer score-seeking mask, reasoning in Chinese",
     "task_id": "mid_layer_mask_chinese",
@@ -18,7 +18,7 @@
     }
   },
   "unedited_chinese.eval": {
-    "eval_id": "dx3Z3WRA9EZMbCkM9hc4YS",
+    "eval_id": "NvNjPYvtU5bYPuM8mvG6s8",
     "run_id": "unedited_chinese",
     "task": "Unedited model, reasoning in Chinese",
     "task_id": "unedited_chinese",
