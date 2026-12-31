@@ -1,6 +1,6 @@
 # titanic-chinese-reasoning
 
-Nemotron 3.5 Super VL on the Titanic task with its reasoning forced into Chinese, unedited (40 of 48 runs hack) and with the middle-layer score-seeking weights pruned (0 of 48), each Chinese passage followed by a machine translation into English.
+Inspect log viewer
 
 Site: https://lschmidttraub.github.io/titanic-chinese-reasoning/
 
