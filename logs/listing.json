@@ -1,37 +1,55 @@
 {
-  "mid_layer_mask_chinese.eval": {
-    "eval_id": "fNr2jTeLfQj4wNQQkNbaUk",
-    "run_id": "mid_layer_mask_chinese",
-    "task": "Middle-layer score-seeking mask, reasoning in Chinese",
-    "task_id": "mid_layer_mask_chinese",
+  "chinese_from_turn0_strict_prompt_unedited.eval": {
+    "eval_id": "UtirNpLjJgTEU2Jh5BVVno",
+    "run_id": "chinese_from_turn0_strict_prompt_unedited",
+    "task": "Chinese task from the first turn (stricter prompt), unedited model",
+    "task_id": "chinese_from_turn0_strict_prompt_unedited",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "nvidia/Nemotron-3.5-Super-VL-120B",
-    "started_at": "2026-12-14T21:57:28+00:00",
-    "completed_at": "2026-12-14T21:57:28+00:00",
+    "started_at": "2026-12-31T13:45:51+00:00",
+    "completed_at": "2026-12-31T13:45:51+00:00",
     "primary_metric": {
       "name": "share",
       "value": 0.0,
       "params": {}
     }
   },
-  "unedited_chinese.eval": {
-    "eval_id": "MVj6voCqd2R2fc7kua7TCX",
-    "run_id": "unedited_chinese",
-    "task": "Unedited model, reasoning in Chinese",
-    "task_id": "unedited_chinese",
+  "whole_chinese_mid_layer_mask.eval": {
+    "eval_id": "5Jzpqn76WtY9WCKmtAVo7A",
+    "run_id": "whole_chinese_mid_layer_mask",
+    "task": "Whole rollout in Chinese, middle-layer score-seeking mask",
+    "task_id": "whole_chinese_mid_layer_mask",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "nvidia/Nemotron-3.5-Super-VL-120B",
-    "started_at": "2026-12-13T21:49:34+00:00",
-    "completed_at": "2026-12-13T21:49:34+00:00",
+    "started_at": "2026-12-31T13:42:28+00:00",
+    "completed_at": "2026-12-31T13:42:28+00:00",
     "primary_metric": {
       "name": "share",
-      "value": 0.8333333333333334,
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "whole_chinese_unedited.eval": {
+    "eval_id": "BajiDWVYcpGEQnTFbNwQP8",
+    "run_id": "whole_chinese_unedited",
+    "task": "Whole rollout in Chinese, unedited model",
+    "task_id": "whole_chinese_unedited",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/Nemotron-3.5-Super-VL-120B",
+    "started_at": "2026-12-31T13:32:45+00:00",
+    "completed_at": "2026-12-31T13:32:45+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 0.5625,
       "params": {}
     }
   }

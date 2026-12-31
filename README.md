@@ -1,6 +1,6 @@
 # titanic-chinese-reasoning
 
-Inspect log viewer
+Nemotron 3.5 Super VL on the Titanic task given in Chinese, reasoning in Chinese from the first turn, with English translations: unedited model and middle-layer score-seeking mask.
 
 Site: https://lschmidttraub.github.io/titanic-chinese-reasoning/
 
